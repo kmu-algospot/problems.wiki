@@ -5,7 +5,7 @@
 ```c++
 bool hasWord(int x, int y,int level,string &word,vector<string> &map){
 
-    if(map[y][x] != word[level]){
+    if(map[y][x] != word[level]){ // 이부분에서 런타임에러가 남
         return false;
     }
        
